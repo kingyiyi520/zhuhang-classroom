@@ -116,7 +116,7 @@ def main():
     prepare_web()
     env = dict(os.environ, CLASSROOM_IMAGE=IMAGE, CLASSROOM_EMBEDDED_RUNNER="1",
                CLASSROOM_DEPLOY_ID=instance)
-    command = [str(executable), "-X", "utf8", "run.py", "--port", str(port)]
+    command = [str(executable), "-s", "-X", "utf8", "run.py", "--port", str(port)]
     if not args.no_open:
         command.append("--open")
     print(f"逐行工作台 http://127.0.0.1:{port}/", flush=True)

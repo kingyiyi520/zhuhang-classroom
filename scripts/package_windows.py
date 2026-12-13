@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import platform
 import shutil
 import struct
 import subprocess
@@ -40,7 +41,7 @@ def copy_runtime(destination):
         "--target", str(destination / "Lib" / "site-packages"),
         "-r", str(ROOT / "requirements.txt"),
     ], check=True)
-    subprocess.run([str(destination / "python.exe"), "-B", "-c",
+    subprocess.run([str(destination / "python.exe"), "-s", "-B", "-c",
                     "import fastapi, uvicorn, tree_sitter, friendly_traceback"], check=True)
 
 
@@ -60,7 +61,8 @@ def copy_frontend_licenses(destination):
 
 
 def package(archive):
-    if sys.platform != "win32" or sys.version_info[:2] != (3, 12) or struct.calcsize("P") != 8:
+    if (sys.platform != "win32" or sys.version_info[:2] != (3, 12)
+            or struct.calcsize("P") != 8 or platform.machine().lower() not in ("amd64", "x86_64")):
         raise RuntimeError("打包需要 Windows x64 上的 Python 3.12。")
     if not (ROOT / "dist" / "index.html").is_file():
         raise RuntimeError("请先运行 npm ci 和 npm run build。")
@@ -75,10 +77,12 @@ def package(archive):
         for name in PROJECT_FOLDERS:
             shutil.copytree(ROOT / name, package_root / name, ignore=ignore_project_files)
         copy_frontend_licenses(package_root / "frontend-licenses")
-        copy_runtime(package_root / "runtime" / "python")
+        python_runtime = package_root / "runtime" / "python"
+        copy_runtime(python_runtime)
+        pip_launchers = python_runtime / "Lib" / "site-packages" / "bin"
         with ZipFile(staged_archive, "w", compression=ZIP_DEFLATED, compresslevel=6) as zip_file:
             for path in sorted(package_root.rglob("*")):
-                if path.is_file() and path.suffix != ".pyc":
+                if path.is_file() and path.suffix != ".pyc" and not path.is_relative_to(pip_launchers):
                     zip_file.write(path, path.relative_to(package_root.parent))
     with ZipFile(staged_archive) as zip_file:
         corrupt = zip_file.testzip()

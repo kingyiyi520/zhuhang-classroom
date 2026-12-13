@@ -3,7 +3,7 @@ setlocal
 chcp 65001 >nul
 cd /d "%~dp0"
 if exist "runtime\python\python.exe" (
-    "runtime\python\python.exe" -X utf8 deploy.py %*
+    "runtime\python\python.exe" -s -X utf8 deploy.py %*
 ) else if exist ".venv\Scripts\python.exe" (
     ".venv\Scripts\python.exe" -X utf8 deploy.py %*
 ) else (

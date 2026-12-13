@@ -42,6 +42,7 @@ const options = {
 }
 
 let api, editor, sourceModel, candidateModel, sourceListener, diffListener, diagnostics, sourceView
+let comparisonModel
 let mounted = true
 let lineFocus, focusTimer
 
@@ -55,6 +56,12 @@ function disposeView() {
   lineFocus = null
   diffListener?.dispose()
   diagnostics?.clear()
+  if (comparisonModel) {
+    // Cancel the diff worker before releasing the text models it reads.
+    editor.setModel(null)
+    comparisonModel.dispose()
+    comparisonModel = null
+  }
   editor?.dispose()
   candidateModel?.dispose()
   editor = candidateModel = diagnostics = diffListener = null
@@ -138,7 +145,8 @@ function showComparison() {
   })
   editor.getOriginalEditor().updateOptions({ ariaLabel: '原始代码', renderValidationDecorations: 'on' })
   editor.getModifiedEditor().updateOptions({ ariaLabel: props.modifiedLabel })
-  editor.setModel({ original: sourceModel, modified: candidateModel })
+  comparisonModel = editor.createViewModel({ original: sourceModel, modified: candidateModel })
+  editor.setModel(comparisonModel)
   decorate()
   diffListener = editor.onDidUpdateDiff(() => {
     const change = editor.getLineChanges()?.[0]

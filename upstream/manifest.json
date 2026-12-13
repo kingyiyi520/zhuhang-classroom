@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "codesleuth",
+      "name": "CodeSleuth",
+      "repository": "yashrajagawane/codesleuth",
+      "url": "https://github.com/yashrajagawane/codesleuth",
+      "commit": "1c7cb3e0a62d372d9a2c7c51e1d87b198ec4f71d",
+      "folder": "codesleuth",
+      "fileCount": 43,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "src/lib/seed.ts",
+          "label": "原始调试案例"
+        },
+        {
+          "path": "package.json",
+          "label": "项目依赖清单"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/yashrajagawane/codesleuth/tar.gz/1c7cb3e0a62d372d9a2c7c51e1d87b198ec4f71d",
+      "archiveSha256": "d66dbe81e38360666ab9b4dd8dbdc754cfc56f50b92a3b07b28fea3e7b79a011",
+      "archiveBytes": 1169232
+    },
+    {
+      "id": "pet",
+      "name": "PET",
+      "repository": "ChhabhayaManan/PET",
+      "url": "https://github.com/ChhabhayaManan/PET",
+      "commit": "7465e5358768f62ff088f64f750b3b800caaaf92",
+      "folder": "pet",
+      "fileCount": 641,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "backend/app/features/practice/router_topic_practice.py",
+          "label": "分主题练习接口"
+        },
+        {
+          "path": "docker-compose.yml",
+          "label": "本地服务定义"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/ChhabhayaManan/PET/tar.gz/7465e5358768f62ff088f64f750b3b800caaaf92",
+      "archiveSha256": "1991c88eeaaae9c3d2c1e89a79d7b6c86210dd2da5f318954eedc8cbf7dcb5fb",
+      "archiveBytes": 5474877
+    },
+    {
+      "id": "artemis",
+      "name": "Artemis",
+      "repository": "ls1intum/Artemis",
+      "url": "https://github.com/ls1intum/Artemis",
+      "commit": "effa2b18f706c8ade51e02d9eff361955dc047db",
+      "folder": "artemis",
+      "fileCount": 16404,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "src/main/resources/templates/c/gcc/exercise/helloWorld.c",
+          "label": "C 语言练习模板"
+        },
+        {
+          "path": "src/main/resources/templates/c/gcc/test/tests/TestOutput.py",
+          "label": "标准输出测试"
+        },
+        {
+          "path": "LICENSE",
+          "label": "许可或版权声明"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/ls1intum/Artemis/tar.gz/effa2b18f706c8ade51e02d9eff361955dc047db",
+      "archiveSha256": "6d7c5b0f951a51333755433352bf2d94350d812f8a0df353cdd0546aacf39300",
+      "archiveBytes": 108658920
+    },
+    {
+      "id": "friendly-traceback",
+      "name": "Friendly Traceback",
+      "repository": "friendly-traceback/friendly-traceback",
+      "url": "https://github.com/friendly-traceback/friendly-traceback",
+      "commit": "995a95b3bec2592e96b25134d6a58002d021978d",
+      "folder": "friendly-traceback",
+      "fileCount": 487,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "LICENSE",
+          "label": "许可或版权声明"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/friendly-traceback/friendly-traceback/tar.gz/995a95b3bec2592e96b25134d6a58002d021978d",
+      "archiveSha256": "da80b257d5d3152c6bff64d51cacdfef09a4ca35294d16fb441ddc7af8ad3a4f",
+      "archiveBytes": 856936
+    },
+    {
+      "id": "judge0-ide",
+      "name": "Judge0 IDE",
+      "repository": "judge0/ide",
+      "url": "https://github.com/judge0/ide",
+      "commit": "4e0e7a4bfe3217e07f4a88967bc7d4837b8e38c0",
+      "folder": "judge0-ide",
+      "fileCount": 152,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "js/ide.js",
+          "label": "在线编辑器与官方运行样例"
+        },
+        {
+          "path": "index.html",
+          "label": "编辑器页面入口"
+        },
+        {
+          "path": "LICENSE",
+          "label": "许可或版权声明"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/judge0/ide/tar.gz/4e0e7a4bfe3217e07f4a88967bc7d4837b8e38c0",
+      "archiveSha256": "8a26574edc717760795bc4c6a26473cdce0651ee5bc221ce176ab4e2e8f7f819",
+      "archiveBytes": 6573931
+    },
+    {
+      "id": "compiler-explorer",
+      "name": "Compiler Explorer",
+      "repository": "compiler-explorer/compiler-explorer",
+      "url": "https://github.com/compiler-explorer/compiler-explorer",
+      "commit": "6ae257786442e59f8e6a87a51676fa458050a402",
+      "folder": "compiler-explorer",
+      "fileCount": 3131,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "lib/parsers/asm-parser.ts",
+          "label": "汇编解析器"
+        },
+        {
+          "path": "lib/parsers/source-line-handler.ts",
+          "label": "汇编回跳源码规则"
+        },
+        {
+          "path": "examples/c/default.c",
+          "label": "C 语言官方示例"
+        },
+        {
+          "path": "LICENSE",
+          "label": "许可或版权声明"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/compiler-explorer/compiler-explorer/tar.gz/6ae257786442e59f8e6a87a51676fa458050a402",
+      "archiveSha256": "004e05e054a58eb973c8c7a2351cd42c27dc07bee1e2a5656322c46e03732e2d",
+      "archiveBytes": 20960140,
+      "symlinks": {
+        "public/favicon-winprod.ico": "favicon.ico",
+        "public/favicon-winstaging.ico": "favicon-staging.ico",
+        "public/favicon-wintest.ico": "favicon-dev.ico",
+        "public/site-logo-winprod.svg": "site-logo.svg",
+        "public/site-logo-winstaging.svg": "site-logo-staging.svg",
+        "public/site-logo-wintest.svg": "site-logo-dev.svg",
+        "public/site-logo.svg": "../views/resources/site-logo.svg"
+      }
+    },
+    {
+      "id": "exercism",
+      "name": "Exercism",
+      "repository": "exercism/website",
+      "url": "https://github.com/exercism/website",
+      "commit": "27311dd9bbcfc8f90a261675f26c1e462d54246f",
+      "folder": "exercism",
+      "fileCount": 7683,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "app/models/exercise.rb",
+          "label": "练习数据模型"
+        },
+        {
+          "path": "app/controllers/tracks_controller.rb",
+          "label": "课程路径入口"
+        },
+        {
+          "path": "Gemfile",
+          "label": "项目依赖清单"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/exercism/website/tar.gz/27311dd9bbcfc8f90a261675f26c1e462d54246f",
+      "archiveSha256": "3338bba8117eb968a97063772a93d485e129090ecd7eb4c0f5297880ddffd804",
+      "archiveBytes": 14174405,
+      "symlinks": {
+        ".github/copilot-instructions.md": "../AGENTS.md",
+        "CLAUDE.md": "AGENTS.md"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "id": "exercism-problem-specifications",
+      "name": "Exercism 题目规范",
+      "repository": "exercism/problem-specifications",
+      "url": "https://github.com/exercism/problem-specifications",
+      "commit": "81954f93026566a011560c8ae3a9a58f18c6b0fd",
+      "folder": "exercism-problem-specifications",
+      "fileCount": 559,
+      "readme": "README.md",
+      "entries": [
+        {
+          "path": "README.md",
+          "label": "仓库说明"
+        },
+        {
+          "path": "exercises/leap/canonical-data.json",
+          "label": "闰年规范测试"
+        },
+        {
+          "path": "exercises/raindrops/canonical-data.json",
+          "label": "雨滴规范测试"
+        },
+        {
+          "path": "exercises/difference-of-squares/canonical-data.json",
+          "label": "平方差规范测试"
+        },
+        {
+          "path": "LICENSE",
+          "label": "许可或版权声明"
+        }
+      ],
+      "archiveUrl": "https://codeload.github.com/exercism/problem-specifications/tar.gz/81954f93026566a011560c8ae3a9a58f18c6b0fd",
+      "archiveSha256": "2db5f903184483fdb35e768f00f663bb3f5939744a426fb2548d30a542bd2d67",
+      "archiveBytes": 311313
+    }
+  ]
+}

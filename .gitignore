@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+dist/
+.cache/
+.taste-skill/
+.runtime/
+runtime/
+upstream/*
+!upstream/manifest.json
+__pycache__/
+*.pyc
+.env
